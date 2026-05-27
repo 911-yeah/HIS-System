@@ -1,0 +1,67 @@
+# Project: HospitalSystem
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+OBJ      = main.o file.o admin.o department.o doctor.o patient.o medicalstaff.o room.o patient_manager.o doctor_manager.o ward_manager.o tool.o report.o drug.o
+LINKOBJ  = main.o file.o admin.o department.o doctor.o patient.o medicalstaff.o room.o patient_manager.o doctor_manager.o ward_manager.o tool.o report.o drug.o
+LIBS     = -L"D:/devc++/Dev-Cpp/MinGW64/lib" -L"D:/devc++/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -g3
+INCS     = -I"D:/devc++/Dev-Cpp/MinGW64/include" -I"D:/devc++/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"D:/devc++/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
+CXXINCS  = -I"D:/devc++/Dev-Cpp/MinGW64/include" -I"D:/devc++/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"D:/devc++/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"D:/devc++/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
+BIN      = HospitalSystem.exe
+CXXFLAGS = $(CXXINCS) -g3
+CFLAGS   = $(INCS) -g3
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CC) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+main.o: main.c
+	$(CC) -c main.c -o main.o $(CFLAGS)
+
+file.o: file.c
+	$(CC) -c file.c -o file.o $(CFLAGS)
+
+admin.o: admin.c
+	$(CC) -c admin.c -o admin.o $(CFLAGS)
+
+department.o: department.c
+	$(CC) -c department.c -o department.o $(CFLAGS)
+
+doctor.o: doctor.c
+	$(CC) -c doctor.c -o doctor.o $(CFLAGS)
+
+patient.o: patient.c
+	$(CC) -c patient.c -o patient.o $(CFLAGS)
+
+medicalstaff.o: medicalstaff.c
+	$(CC) -c medicalstaff.c -o medicalstaff.o $(CFLAGS)
+
+room.o: room.c
+	$(CC) -c room.c -o room.o $(CFLAGS)
+
+patient_manager.o: patient_manager.c
+	$(CC) -c patient_manager.c -o patient_manager.o $(CFLAGS)
+
+doctor_manager.o: doctor_manager.c
+	$(CC) -c doctor_manager.c -o doctor_manager.o $(CFLAGS)
+
+ward_manager.o: ward_manager.c
+	$(CC) -c ward_manager.c -o ward_manager.o $(CFLAGS)
+
+tool.o: tool.c
+	$(CC) -c tool.c -o tool.o $(CFLAGS)
+
+report.o: report.c
+	$(CC) -c report.c -o report.o $(CFLAGS)
+
+drug.o: drug.c
+	$(CC) -c drug.c -o drug.o $(CFLAGS)

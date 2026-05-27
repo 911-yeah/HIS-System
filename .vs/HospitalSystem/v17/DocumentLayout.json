@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\devc\u002B\u002B\\HospitalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:patient_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:patient_manager.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\patient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:patient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\patient.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:patient.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\file.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:file.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\devc\u002B\u002B\\HospitalSystem\\file.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:file.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "patient_manager.h",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.h",
+              "RelativeDocumentMoniker": "patient_manager.h",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.h",
+              "RelativeToolTip": "patient_manager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-07T08:48:10.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "patient_manager.c",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.c",
+              "RelativeDocumentMoniker": "patient_manager.c",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\patient_manager.c",
+              "RelativeToolTip": "patient_manager.c",
+              "ViewState": "AgIAAKcGAAAAAAAAAAAIwMsGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-07T08:47:53.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "patient.h",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\patient.h",
+              "RelativeDocumentMoniker": "patient.h",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\patient.h",
+              "RelativeToolTip": "patient.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-07T08:47:43.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "patient.c",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\patient.c",
+              "RelativeDocumentMoniker": "patient.c",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\patient.c",
+              "RelativeToolTip": "patient.c",
+              "ViewState": "AgIAAA8EAAAAAAAAAAAIwCQEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-07T08:47:19.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "file.c",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\file.c",
+              "RelativeDocumentMoniker": "file.c",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\file.c",
+              "RelativeToolTip": "file.c",
+              "ViewState": "AgIAAHEDAAAAAAAAAAAIwI8DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-07T08:43:27.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "file.h",
+              "DocumentMoniker": "D:\\devc\u002B\u002B\\HospitalSystem\\file.h",
+              "RelativeDocumentMoniker": "file.h",
+              "ToolTip": "D:\\devc\u002B\u002B\\HospitalSystem\\file.h",
+              "RelativeToolTip": "file.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-07T08:43:08.028Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
